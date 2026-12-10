@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  display: flex;
+  justify-content: center;
+}
+
+.game {
+  width: 100%;
+  max-width: 480px;
+}
+
+h1 {
+  margin: 0 0 16px 0;
+  font-size: 28px;
+  color: #0f172a;
+}
+
+.controls {
+  margin-bottom: 12px;
+}
+
+.control-button {
+  background: #1d635d;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.control-button:hover {
+  background: #154e49;
+}
+
+.stats {
+  margin: 12px 0 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+#status {
+  margin: 0 0 16px 0;
+  font-size: 15px;
+  color: #475569;
+}
+
+.board {
+  display: grid;
+  gap: clamp(3px, 1vw, 7px);
+  width: 100%;
+  padding: 8px;
+  border-radius: 12px;
+  background: #102a43;
+}
+
+.tile {
+  aspect-ratio: 1;
+  min-width: 0;
+  border: 0;
+  border-radius: 5px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.tile.correct,
+.tile.answer {
+  outline: 3px solid #ffffff;
+  outline-offset: -3px;
+}
+
+.tile.wrong {
+  outline: 3px solid #ef4444;
+  outline-offset: -3px;
+}
+
+dialog {
+  border: none;
+  border-radius: 16px;
+  padding: 24px 28px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  color: #0f172a;
+  min-width: 260px;
+}
+
+dialog::backdrop {
+  background: rgba(15, 23, 42, 0.5);
+}
+
+dialog h2 {
+  margin: 0 0 12px 0;
+  font-size: 22px;
+}
+
+dialog p {
+  margin: 0 0 20px 0;
+  font-size: 16px;
+  color: #334155;
+}
