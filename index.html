@@ -10,9 +10,24 @@
 <body>
   <main class="game">
     <h1>顏色獵人</h1>
-
-    <p id="status" role="status">先觀察九格是否同色。</p>
+    <div class="controls">
+      <button id="apply" class="control-button" type="button">開始／重玩</button>
+    </div>
+    <p class="stats">
+      已通過 <span id="score">0</span> 關，
+      第 <span id="level">1</span> 關，
+      剩餘 <span id="time">30</span> 秒
+    </p>
+    <p id="status" role="status">按開始，看看 30 秒能通過幾關。</p>
     <div id="board" class="board" aria-label="色塊棋盤"></div>
   </main>
+
+  <dialog id="results" aria-labelledby="result-title">
+    <h2 id="result-title">本局統計</h2>
+    <p id="result-text"></p>
+    <form method="dialog">
+      <button class="control-button">關閉</button>
+    </form>
+  </dialog>
 </body>
 </html>

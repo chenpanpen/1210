@@ -1,31 +1,58 @@
-:root {
-  color-scheme: light;
-  font-family: "Microsoft JhengHei", system-ui, sans-serif;
-  color: #102a43;
-  background: #edf5f3;
+* {
+  box-sizing: border-box;
 }
 
-* { box-sizing: border-box; }
-body { margin: 0; padding: 20px 12px; }
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  display: flex;
+  justify-content: center;
+}
+
 .game {
-  width: min(100%, 530px);
-  margin: auto;
-  padding: clamp(14px, 4vw, 24px);
-  border-radius: 18px;
-  background: #fff;
-  box-shadow: 0 10px 36px #102a4315;
+  width: 100%;
+  max-width: 480px;
 }
-h1 { margin: 0 0 12px; }
-.controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-.stats { font-weight: 700; font-variant-numeric: tabular-nums; }
-#status { color: #245773; min-height: 1.5em; }
-select, button { font: inherit; }
-.control-button, select {
-  border: 1px solid #23706d;
-  border-radius: 7px;
-  padding: 6px 10px;
+
+h1 {
+  margin: 0 0 16px 0;
+  font-size: 28px;
+  color: #0f172a;
 }
-.control-button { color: white; background: #1e6764; cursor: pointer; }
+
+.controls {
+  margin-bottom: 12px;
+}
+
+.control-button {
+  background: #1d635d;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.control-button:hover {
+  background: #154e49;
+}
+
+.stats {
+  margin: 12px 0 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+#status {
+  margin: 0 0 16px 0;
+  font-size: 15px;
+  color: #475569;
+}
 
 .board {
   display: grid;
@@ -35,6 +62,7 @@ select, button { font: inherit; }
   border-radius: 12px;
   background: #102a43;
 }
+
 .tile {
   aspect-ratio: 1;
   min-width: 0;
@@ -43,15 +71,38 @@ select, button { font: inherit; }
   padding: 0;
   cursor: pointer;
 }
-.tile:focus-visible { outline: 2px dashed white; outline-offset: -4px; }
-.tile.correct, .tile.answer { box-shadow: inset 0 0 0 3px #fff, inset 0 0 0 6px #102a43; }
-.tile.wrong { box-shadow: inset 0 0 0 4px #bb1b2f; }
+
+.tile.correct,
+.tile.answer {
+  outline: 3px solid #ffffff;
+  outline-offset: -3px;
+}
+
+.tile.wrong {
+  outline: 3px solid #ef4444;
+  outline-offset: -3px;
+}
 
 dialog {
-  border: 0;
-  border-radius: 14px;
-  padding: 24px;
-  color: #102a43;
-  box-shadow: 0 15px 50px #102a4360;
+  border: none;
+  border-radius: 16px;
+  padding: 24px 28px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  color: #0f172a;
+  min-width: 260px;
 }
-dialog::backdrop { background: #102a4399; }
+
+dialog::backdrop {
+  background: rgba(15, 23, 42, 0.5);
+}
+
+dialog h2 {
+  margin: 0 0 12px 0;
+  font-size: 22px;
+}
+
+dialog p {
+  margin: 0 0 20px 0;
+  font-size: 16px;
+  color: #334155;
+}
